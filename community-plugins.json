@@ -72756,5 +72756,12 @@
     "author": "dmstory",
     "description": "Render mermaid code blocks with upstream mermaid, so standard config like theme, look and themeVariables works again - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dmstory/obsidian-mermaid-standard"
+  },
+  {
+    "id": "research-learning-community",
+    "name": "Research-based Learning Community",
+    "author": "denghao",
+    "description": "领域 → AI 综述 → 核验文献 → 略读 → 精读卡片：一条可追溯的研究阅读链路（Research-based Learning Community）。",
+    "repo": "PBL-EDU/research-learning-community"
   }
 ]

@@ -76725,5 +76725,12 @@
     "author": "kevin",
     "description": "Turn pasted URLs into titled Markdown links, with a browser-session fallback for sites that reject ordinary requests. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cantbeblank96/Session_Link_Titles"
+  },
+  {
+    "id": "literacy-assessment",
+    "name": "Literacy Teacher Workbench",
+    "author": "denghao",
+    "description": "Local-first literacy assessment workbench with DeepSeek official OCR, vision and short ASR; generate evidence-linked reports and redacted public versions.",
+    "repo": "PBL-EDU/literacy-assessment"
   }
 ]
